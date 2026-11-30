@@ -25,10 +25,4 @@
 #-sdl3-nodoc
 (eval-when (:compile-toplevel :load-toplevel :execute)
   (load-docstrings (asdf:system-relative-pathname :sdl3 "doc/docstrings.lisp")
-                   (find-package :sdl3))
-
-  (load-docstrings (asdf:system-relative-pathname :sdl3 "doc/image_docstrings.lisp")
-                   (find-package :sdl3-image))
-
-  (load-docstrings (asdf:system-relative-pathname :sdl3 "doc/ttf_docstrings.lisp")
-                   (find-package :sdl3-ttf)))
+                   (find-package :sdl3)))
