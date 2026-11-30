@@ -104,7 +104,7 @@ get args list like (foo :int :direction :output)"
   "function use to generate wrap function's arguments list"
   (if (null ptr-args)
       args
-      (reverse (set-difference args ptr-args))))
+      (remove-if (lambda (arg) (member arg ptr-args)) args)))
 
 (defun translate-output-map (lst)
   "function use to translate output values from c function to lisp"
